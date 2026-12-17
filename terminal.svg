@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="622" viewBox="0 0 800 622" role="img" aria-label="Terminal: Vineela, data engineer and AI engineer. Informatica, Azure Data Factory, Databricks, Microsoft Fabric, Oracle GoldenGate. Ericsson, Brookfield Renewable, Bank of America.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:14px;white-space:pre}
+.l{opacity:0;animation:show .01s forwards}
+.ty{clip-path:inset(0 100% 0 0);animation-name:type;animation-fill-mode:forwards}
+.cur{opacity:0;animation:blink 1s step-end infinite}
+@keyframes show{to{opacity:1}}
+@keyframes type{to{clip-path:inset(0 0 0 0)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+</style>
+<rect width="800" height="622" rx="10" fill="#010409" stroke="#30363d"/>
+<path d="M0 10a10 10 0 0 1 10-10h780a10 10 0 0 1 10 10v24H0z" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#f85149"/><circle cx="40" cy="17" r="6" fill="#e3b341"/><circle cx="60" cy="17" r="6" fill="#3fb950"/>
+<text x="400.0" y="22" fill="#7d8590" text-anchor="middle" style="font-size:12px">vineela@github: ~</text>
+<text class="l" x="24" y="62" style="animation-delay:0.40s"><tspan fill="#3fb950">vineela@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#e6edf3">$ </tspan></text>
+<text class="ty" x="175.7" y="62" fill="#e6edf3" style="animation-delay:0.65s;animation-duration:0.48s;animation-timing-function:steps(8,end)">neofetch</text>
+<text class="l" x="24" y="84" style="animation-delay:1.48s"><tspan fill="#79c0ff">    ╭───────────╮      </tspan><tspan fill="#3fb950">vineela</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#3fb950">github</tspan></text>
+<text class="l" x="24" y="106" style="animation-delay:1.60s"><tspan fill="#79c0ff">    │  ◉     ◉  │      </tspan><tspan fill="#7d8590">────────────────────────────────────</tspan></text>
+<text class="l" x="24" y="128" style="animation-delay:1.72s"><tspan fill="#79c0ff">    │     ▽     │      </tspan><tspan fill="#e3b341">Role      </tspan><tspan fill="#e6edf3">Data engineer and AI engineer</tspan></text>
+<text class="l" x="24" y="150" style="animation-delay:1.84s"><tspan fill="#79c0ff">    ╰─────┬─────╯      </tspan><tspan fill="#e3b341">Uptime    </tspan><tspan fill="#e6edf3">5 yrs in software</tspan></text>
+<text class="l" x="24" y="172" style="animation-delay:1.96s"><tspan fill="#79c0ff">     ╭────┴────╮       </tspan><tspan fill="#e3b341">Languages </tspan><tspan fill="#e6edf3">Python · SQL (T-SQL, PL/SQL) · Java · Bash</tspan></text>
+<text class="l" x="24" y="194" style="animation-delay:2.08s"><tspan fill="#79c0ff"> ────┤ agents  ├────   </tspan><tspan fill="#e3b341">ETL+Cloud </tspan><tspan fill="#e6edf3">Informatica PowerCenter and IICS · Azure Data Factory</tspan></text>
+<text class="l" x="24" y="216" style="animation-delay:2.20s"><tspan fill="#79c0ff">     ╰────┬────╯       </tspan><tspan fill="#e3b341">          </tspan><tspan fill="#e6edf3">Azure Databricks · Azure Data Lake · Microsoft Fabric</tspan></text>
+<text class="l" x="24" y="238" style="animation-delay:2.32s"><tspan fill="#79c0ff">     ╭────┴────╮       </tspan><tspan fill="#e3b341">Databases </tspan><tspan fill="#e6edf3">Oracle · SQL Server · PostgreSQL · MongoDB</tspan></text>
+<text class="l" x="24" y="260" style="animation-delay:2.44s"><tspan fill="#79c0ff">     │  data   │       </tspan><tspan fill="#e3b341">Patterns  </tspan><tspan fill="#e6edf3">CDC · SCD 1 and 2 · incremental loads · medallion</tspan></text>
+<text class="l" x="24" y="282" style="animation-delay:2.56s"><tspan fill="#79c0ff">     ╰─────────╯       </tspan><tspan fill="#e3b341">Agents    </tspan><tspan fill="#e6edf3">orchestration · evaluation · guardrails · RAG</tspan></text>
+<text class="l" x="24" y="304" style="animation-delay:2.68s"><tspan fill="#79c0ff">                       </tspan><tspan fill="#e3b341">Location  </tspan><tspan fill="#e6edf3">Canada · MCS @ Carleton (2027)</tspan></text>
+<text class="l" x="24" y="348" style="animation-delay:2.80s"><tspan fill="#3fb950">vineela@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#e6edf3">$ </tspan></text>
+<text class="ty" x="175.7" y="348" fill="#e6edf3" style="animation-delay:3.05s;animation-duration:1.56s;animation-timing-function:steps(26,end)">git log --career --oneline</text>
+<text class="l" x="24" y="370" style="animation-delay:4.96s"><tspan fill="#e3b341">a1f3c2e </tspan><tspan fill="#d2a8ff">(HEAD) </tspan><tspan fill="#e6edf3">2026  Ericsson    multi-agent system, retrieval, independent eval agent</tspan></text>
+<text class="l" x="24" y="392" style="animation-delay:5.08s"><tspan fill="#e3b341">7be41d0 </tspan><tspan fill="#e6edf3">       </tspan><tspan fill="#e6edf3">2026  Brookfield  medallion layers in Microsoft Fabric, A2A agent workflow</tspan></text>
+<text class="l" x="24" y="414" style="animation-delay:5.20s"><tspan fill="#e3b341">3c9a8f1 </tspan><tspan fill="#e6edf3">       </tspan><tspan fill="#e6edf3">2020  BofA        Informatica + ADF ETL, GoldenGate, PL/SQL (60% faster)</tspan></text>
+<text class="l" x="24" y="458" style="animation-delay:5.32s"><tspan fill="#3fb950">vineela@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#e6edf3">$ </tspan></text>
+<text class="ty" x="175.7" y="458" fill="#e6edf3" style="animation-delay:5.57s;animation-duration:0.66s;animation-timing-function:steps(11,end)">cat now.txt</text>
+<text class="l" x="24" y="480" style="animation-delay:6.58s"><tspan fill="#e6edf3">exploring:</tspan></text>
+<text class="l" x="24" y="502" style="animation-delay:6.70s"><tspan fill="#7d8590">  ▸ </tspan><tspan fill="#d2a8ff">ontologies</tspan><tspan fill="#e6edf3"> as a grounding layer for AI agents</tspan></text>
+<text class="l" x="24" y="524" style="animation-delay:6.82s"><tspan fill="#7d8590">  ▸ </tspan><tspan fill="#d2a8ff">resilient agents</tspan><tspan fill="#e6edf3"> that recover when tools fail</tspan></text>
+<text class="l" x="24" y="546" style="animation-delay:6.94s"><tspan fill="#7d8590">  ▸ </tspan><tspan fill="#d2a8ff">memory palaces</tspan><tspan fill="#e6edf3">: structured long-term memory for agents</tspan></text>
+<text class="l" x="24" y="568" style="animation-delay:7.06s"><tspan fill="#7d8590">  ▸ </tspan><tspan fill="#d2a8ff">guardrails</tspan><tspan fill="#e6edf3"> that check tool calls before they run</tspan></text>
+<text class="l" x="24" y="590" style="animation-delay:7.18s"><tspan fill="#3fb950">vineela@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#e6edf3">$ </tspan></text>
+<rect class="cur" x="175.7" y="576" width="9" height="18" fill="#e6edf3" style="animation-delay:7.18s"/>
+</svg>
