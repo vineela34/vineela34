@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center">
+  <img src="./terminal.svg" width="800" alt="Terminal intro: Vineela, data engineer and AI engineer. Informatica PowerCenter and IICS, Azure Data Factory, Databricks, Microsoft Fabric. Ericsson, Brookfield Renewable, Bank of America." />
+</p>
 
-<!--
-**vineela34/vineela34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/Informatica-PowerCenter%20%7C%20IICS-0B3D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Azure-Data%20Factory%20%7C%20Databricks%20%7C%20ADLS-0B3D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-Lakehouse%20%7C%20Warehouse-0B3D91?style=flat-square" />
+  <br/>
+  <img src="https://img.shields.io/badge/Oracle-GoldenGate%20%7C%20PL%2FSQL-0B3D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL%20Server-T--SQL-0B3D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-0B3D91?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-0B3D91?style=flat-square&logo=apachespark&logoColor=white" />
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/p-vineela/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
